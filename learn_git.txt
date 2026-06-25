@@ -1,0 +1,17 @@
+intialize git - git intialize
+
+to check staging area  - git status
+
+
+to add files/folders to staging area - git add chapter1.txt
+
+to commit changes - git commit -m "Completed chapter 1"
+
+to change name  - $ git config --global user.name "Kalyan K R"
+
+to change email - git config --global user.email "kalyankr0856@gmail.com"
+
+to check name and mail - git config --global --list
+
+to check the commits made - git log
+
