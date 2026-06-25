@@ -1,1 +1,1 @@
-This is the git intial chapter2 .
+This is the git modified chapter3 .
